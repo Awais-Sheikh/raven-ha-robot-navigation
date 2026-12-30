@@ -1,0 +1,5 @@
+condition,scenario,vlm_model,success,collision,min_distance,path_length,travel_time,vlm_calls,vlm_fallbacks,avg_vlm_latency,avg_reliability
+RAVEN-HA,S1,openai/gpt-4o-mini,True,False,0.995,3.403,12.68,3,0,3.33,0.867
+RAVEN-HA,S1,openai/gpt-4o-mini,True,False,1.934,3.394,5.15,1,0,4.55,0.7
+RAVEN-HA,S1,openai/gpt-4o-mini,True,False,1.822,3.199,3.06,1,0,2.47,0.7
+RAVEN-HA,S1,openai/gpt-4o-mini,False,False,1.665,457.051,60.53,20,0,1.54,0.945
